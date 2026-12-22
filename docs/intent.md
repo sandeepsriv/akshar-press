@@ -113,4 +113,8 @@ For each book, record the price charged, the costs (printing, binding, shipping)
 
 ### Look and feel
 
-The MVP is light mode, designed for a laptop or desktop screen.
+The look follows Akshar Press's brand guidelines, which take priority over any general design guidance. The MVP is light mode, designed for a laptop or desktop screen.
+
+## Constraints
+
+- The technology in `docs/TECH_STACK.md`.
